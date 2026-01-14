@@ -2,7 +2,7 @@
 
 A simple JavaScript app that generates a random number between 1 and 100 on every button click, demonstrating basic DOM manipulation and event handling.
 
-🔗 Live Demo: https://your-username.github.io/repository-name/
+🔗 Live Demo: https://shreyasoma.github.io/RandomNumberGenerator/
 
 ## Features
 
